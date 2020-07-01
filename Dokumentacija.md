@@ -1,11 +1,11 @@
-Domen sajta
+## Domen sajta
 
 
 Projekat “Movie Plus” predstavlja online sajt za rezervisanje karata u bioskopu. Korisnici mogu da rezervisu ili odjave karte I da vide sve te podatke u okviru svog profila. Admin preko admin panela ima punu kontrolu nad userima, filmovima, rezervacijama i logovima svih korisnika. Za autorizacuje sam koristio JWT token koji se generise prilikom logovanje korisnika. Autorizacija izvrsavanje odredjenih komandi je regulisana preko Use Case.
 
 
 
-Funkcionalnosti sajta
+## Funkcionalnosti sajta
 
 * •	Registrovanje korisnika
 * •	Logovanje korisnika
@@ -20,11 +20,11 @@ Funkcionalnosti sajta
 * •	Swagger
 
 
-Dizajn baze podataka sajta
+## Dizajn baze podataka sajta
 
 ![](https://www.linkpicture.com/q/diagram.png)
 
-Stranice:
+# Napomene po stranicama:
 
 ## Dashboard.html
 
@@ -63,6 +63,7 @@ Pretraga filmova po naslovu
 Logs
 
 Pretraga logova po korisniku, use case, datumu od do
-Paginacija (10 prikaza po stranici) I ukupan broj logova iz baze
+Paginacija (10 prikaza po stranici) I ukupan broj logova iz baze    
+Brisanjem korisnika brisu se i svi logovi vezani za njega
 
 ![](https://www.linkpicture.com/q/logs.png)
