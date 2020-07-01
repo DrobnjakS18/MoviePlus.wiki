@@ -21,6 +21,6 @@ Funkcionalnosti sajta
 
 
 Dizajn baze podataka sajta
-![](https://ibb.co/HhGYGnY)
+![](https://linkpicture.com/q/profile_test.png)
 
 
