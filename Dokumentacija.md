@@ -21,7 +21,7 @@ Funkcionalnosti sajta
 
 
 Dizajn baze podataka sajta
-![](https://www.dropbox.com/home?preview=diagram.png)
+![](https://www.dropbox.com/s/nzv9lislcrj3hya/diagram.png?dl=0)
 
 
 
