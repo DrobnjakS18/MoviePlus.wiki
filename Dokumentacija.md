@@ -21,7 +21,7 @@ Funkcionalnosti sajta
 
 
 Dizajn baze podataka sajta
-![](https://www.google.com/imgres?imgurl=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1508138221679-760a23a2285b%3Fixlib%3Drb-1.2.1%26ixid%3DeyJhcHBfaWQiOjEyMDd9%26w%3D1000%26q%3D80&imgrefurl=https%3A%2F%2Funsplash.com%2Fs%2Fphotos%2Frandom&tbnid=m-Hd86pglGF5EM&vet=12ahUKEwiOzPzK1qzqAhUhMuwKHcSCCCQQMygDegUIARDDAQ..i&docid=YpYw_trHdY78IM&w=1000&h=750&q=random%20image&safe=active&ved=2ahUKEwiOzPzK1qzqAhUhMuwKHcSCCCQQMygDegUIARDDAQ)
+![](https://images.unsplash.com/photo-1508138221679-760a23a2285b?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=967&q=80)
 
 
 
