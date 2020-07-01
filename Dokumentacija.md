@@ -30,6 +30,7 @@ Stranice:
 
 polje Admin panel se pojavljuje samo kada je admin ulogovan
 Programirano je tako da se za isto vreme I salu pusta samo jedan film, ne moze vise. Tako da ce maksimalan broj pretraga za selektovani datum I vreme biti 2 filma, po jedan za svaku salu( Auditorium 1 I Auditorium 2)
+Klikom na Buy Ticket korisniku se salje email da je uspesno rezervisao kartu. Rezervisana karta mu se prikazuje na profilu
 
 ![](https://www.linkpicture.com/q/dash.png)
 
