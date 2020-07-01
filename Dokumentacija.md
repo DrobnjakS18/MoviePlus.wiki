@@ -26,7 +26,7 @@ Dizajn baze podataka sajta
 
 Stranice:
 
-Dashboard.html
+## Dashboard.html
 
 polje Admin panel se pojavljuje samo kada je admin ulogovan
 Programirano je tako da se za isto vreme I salu pusta samo jedan film, ne moze vise. Tako da ce maksimalan broj pretraga za selektovani datum I vreme biti 2 filma, po jedan za svaku salu( Auditorium 1 I Auditorium 2)
@@ -34,7 +34,34 @@ Programirano je tako da se za isto vreme I salu pusta samo jedan film, ne moze v
 ![](https://www.linkpicture.com/q/dash.png)
 
 
-Profile.html
+## Profile.html
 
 Prikaz podataka o trenutno ulogovanom korisniku kao I njegovih rezervisanih karata koje moze da odjavi 
+
+
 ![](https://www.linkpicture.com/q/profile.png)
+
+
+## Admin.html
+
+
+### Users
+
+Prikaz korisnika uz paginaciju( 10 prikaza po stranici ) I ukupnim broj korisnika. Brisanje korisnika kao I unos novih
+
+![](https://www.linkpicture.com/q/users.png)
+
+### Movies
+
+Prikaz filmova uz paginaciju( 10 prikaza po stranici ) I ukupnim broj filmova.
+Brisanje( soft delete ) , unos I izmena filma 
+Pretraga filmova po naslovu
+
+![](https://www.linkpicture.com/q/movie.png)
+
+Logs
+
+Pretraga logova po korisniku, use case, datumu od do
+Paginacija (10 prikaza po stranici) I ukupan broj logova iz baze
+
+![](https://www.linkpicture.com/q/logs.png)
