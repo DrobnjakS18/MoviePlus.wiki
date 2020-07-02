@@ -71,5 +71,5 @@ Brisanjem korisnika brisu se i svi logovi vezani za njega
 ### Screening
 
 Screening tabela Predstavlja prikazivanje filma i po vremenu i u kojoj sali
-
+Update (in progress)   
 ![](https://www.linkpicture.com/q/Screenshot_1_50.png)
