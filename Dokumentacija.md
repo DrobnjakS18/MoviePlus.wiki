@@ -14,7 +14,7 @@ Projekat “Movie Plus” predstavlja online sajt za rezervisanje karata u biosk
 * •	Paginacija 
 * •	Brisanje korisnika
 * •	Brisanje, dodavanje I izmena filmova
-* •	Brisanje, dodavanje I izmena rezervacija ( in progress )
+* •	Brisanje, dodavanje I izmena rezervacija
 * •	Filtriranje logova po nazivu korisnika, use case I datumu od do
 * •	Slanje emaila
 * •	Swagger
@@ -60,10 +60,16 @@ Pretraga filmova po naslovu
 
 ![](https://www.linkpicture.com/q/movie.png)
 
-Logs
+### Logs
 
 Pretraga logova po korisniku, use case, datumu od do
 Paginacija (10 prikaza po stranici) I ukupan broj logova iz baze    
 Brisanjem korisnika brisu se i svi logovi vezani za njega
 
 ![](https://www.linkpicture.com/q/logs.png)
+
+### Screening
+
+Predstavlja prikazivanje filma u po vremenu i u kojoj sali
+
+![](https://www.linkpicture.com/q/Screenshot_1_50.png)
