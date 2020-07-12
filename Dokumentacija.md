@@ -1,7 +1,7 @@
 ## Domen sajta
 
 
-Projekat “Movie Plus” predstavlja online sajt za rezervisanje karata u bioskopu. Korisnici mogu da rezervisu ili odjave karte I da vide sve te podatke u okviru svog profila. Admin preko admin panela ima punu kontrolu nad userima, filmovima, rezervacijama i logovima svih korisnika. Za autorizacuje sam koristio JWT token koji se generise prilikom logovanje korisnika. Autorizacija izvrsavanje odredjenih komandi je regulisana preko Use Case.
+Projekat “Movie Plus” predstavlja online sajt za rezervisanje karata u bioskopu. Korisnici mogu da rezervisu ili odjave karte I da vide sve te podatke u okviru svog profila. Admin preko admin panela ima punu kontrolu nad userima, filmovima, rezervacijama i logovima svih korisnika. Za autorizacuje sam koristio JWT token koji se generise prilikom logovanje korisnika. Autorizacija izvrsavanje odredjenih komandi je regulisana preko Use Case. Pored Web API napravljen je front end sajta koji se nalazi u MoviePlus Front folderu
 
 
 
